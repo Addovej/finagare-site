@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finagare プライバシーポリシー</title>
+<meta name="description" content="Finagare プライバシーポリシー">
+<meta property="og:title" content="Finagare プライバシーポリシー">
+<meta property="og:description" content="Finagare プライバシーポリシー">
+<link rel="alternate" hreflang="en" href="https://finagare.artemverkeev.com/privacy/"><link rel="alternate" hreflang="ru" href="https://finagare.artemverkeev.com/ru/privacy/"><link rel="alternate" hreflang="ja" href="https://finagare.artemverkeev.com/ja/privacy/"><link rel="alternate" hreflang="x-default" href="https://finagare.artemverkeev.com/privacy/"><meta property="og:image" content="https://finagare.artemverkeev.com/assets/og.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body><header class="top"><div class="wrap">
+<a class="brand" href="../../ja/"><svg class="mark" viewBox="0 0 54 62" aria-hidden="true"><path fill="#FAF9F6" d="M14,0 H51 Q54,0 54,3 C54,10 50,14 43,14 H20 Q14,14 14,21 V55 C14,59 11,62 7,62 C3,62 0,59 0,55 V14 C0,6 6,0 14,0 Z"/><path fill="#8DE1BA" d="M24,23 H49 Q53,23 53,27 C53,33 49,36 43,36 H17 V30 Q17,23 24,23 Z"/></svg><span>Finagare</span></a>
+<nav><a href="../../ja/privacy/">プライバシー</a>
+<span class="langs"><a href="../../privacy/" lang="en">English</a><a href="../../ru/privacy/" lang="ru">Русский</a><a href="../../ja/privacy/" lang="ja" aria-current="true">日本語</a></span></nav>
+</div></header><main class="wrap doc"><h1>Finagare プライバシーポリシー</h1>
+<p>施行日：2026年12月17日。Finagare は Android スマートフォン向けの家計簿・資産管理アプリで、Wear OS スマートウォッチ用のコンパニオンアプリがあります。Google Play での提供者は Artem Verkeev（以下「私たち」）です。</p>
+<h2>概要</h2>
+<ul><li>Finagare にはアカウント、私たちのサーバー、広告、アナリティクス、トラッキング、クラッシュレポートの送信がありません。</li><li>お金に関するデータはお使いのスマートフォンに保存されます。私たちがそれを受け取ったり、見たり、販売したりすることはありません。</li><li>データがスマートフォンの外に出るのは、あなたがオンにした機能や使った機能（為替レート、AI 機能、Google ドライブへのバックアップ、文字認識モデルのダウンロード、スマートウォッチ）のためだけで、送信先は以下に記載するサービスであり、私たちではありません。</li></ul>
+<h2>Finagare がスマートフォンに保存するもの</h2>
+<p>口座、取引、カテゴリー、取引先、予算、目標、予定、レシートとその画像、添付ファイル、レポート、設定、アプリの診断ログ。キャプチャーをオンにした場合は、アプリが保存する SMS と通知のテキスト。記録した場合は、取引の場所。これらのデータは Android が他のアプリから保護するアプリ専用の領域に保存されます。Android 自体のバックアップやデバイス間の移行ではコピーされません。AI サービスや為替レートサービスのために入力したキーは、Android Keystore の鍵で暗号化して保存されます。</p>
+<h2>データがスマートフォンの外に出るとき</h2>
+<p><strong>為替レート。</strong> レートを最新に保つため、Finagare はあなたが選んだレート提供元に、お使いの通貨のレートを問い合わせます。問い合わせは変更やオフができるスケジュールに従って自動で行われるほか、「今すぐ更新」をタップしたときにも行われます。リクエストに含まれるのは通貨であり、あなたの情報ではありません。選べる提供元は、欧州中央銀行、Frankfurter、ジョージア国立銀行、ExchangeRate-API、currency-api（jsDelivr と Cloudflare Pages のネットワーク経由）、またはあなたが設定する独自の提供元です。一般的なウェブサイトと同様に、提供元にはお使いのデバイスの IP アドレスが見えます。</p>
+<p><strong>AI 機能：あなたが設定した AI 接続がある場合のみ。</strong> Finagare に AI サービスは組み込まれておらず、あなたが自分のキーで接続（OpenAI、Anthropic、Google Gemini、OpenRouter、その他の互換サービス、またはお使いのデバイスやローカルネットワーク上の Ollama、LM Studio などのサーバー）を追加するまで、どこにも何も送信しません。接続を追加すると：</p>
+<ul><li><em>AI によるレシート認識</em>（初期設定はオフで、初期設定ではスマートフォン上で認識します）は、スキャン、選択、または共有したレシートごとの写真を、カテゴリー名とともに送信します。</li><li>*AI レポート*は、送信する内容をすべて先に表示したうえで、選んだ期間の集計（通貨ごとの収入、支出、残高、借入・貸付、予算、目標）とカテゴリー名を送信します。取引、メモ、口座名、取引先名は決して送信しません。</li><li>*AI によるテンプレート作成*は、ダイアログで「作成」をタップしたときに、開いている 1 件のメッセージ（SMS または通知）、その送信元と時刻、口座・カテゴリー・取引先の名前を送信し、サービスがそのようなメッセージを読み取るテンプレートを作れるようにします。</li></ul>
+<p>サービスがこれらのデータをどう扱うかは、そのサービス自身の規約とプライバシーポリシー、およびあなたとサービスとの契約によって決まります。アプリはこれらのリクエストのログをスマートフォン上に保存しており、オフにしたり消去したりできます。</p>
+<p><strong>Google ドライブへのバックアップ。</strong> バックアップ先に Google ドライブを選ぶと、Finagare はあなたが選んだ Google アカウントで、あなた自身の Google ドライブの <code>Finagare_backups</code> フォルダーにバックアップファイルをアップロードします。アプリがそこで見られるのは、自分が作成したファイルだけです。バックアップは、警告を確認したうえで暗号化なしを選ばない限り、あなたのパスワードで暗号化されます（AES-256-GCM）。AI サービスや為替レートサービスのキーとメッセージのテキストは、暗号化されたバックアップにのみ含まれます。ファイルは Google のプライバシーポリシーに従って Google が保管します。</p>
+<p><strong>文字認識モデル。</strong> スマートフォン上でレシートを認識するためのモデルをダウンロードすると、Finagare は ModelScope から決まったモデルファイルを取得します。あなたやレシートに関する情報は何も送信されません。</p>
+<p><strong>スマートウォッチ。</strong> スマートウォッチ用アプリをインストールしてキャプチャーをオンにすると、スマートウォッチは Google Play 開発者サービスを通じて、支払い通知のテキストを（オンにした場合はスクリーンショットも）スマートフォンへ送ります。スマートウォッチ用アプリが読むのはシステムのスクリーンショットフォルダーだけで、届けた後にコピーは残しません。スマートウォッチへのアクセスの設定では、ローカルネットワーク経由でスマートフォンとスマートウォッチを接続します。</p>
+<p><strong>あなたが共有するもの。</strong> エクスポート、共有したバックアップ、診断ログ、地図で開いた場所は、あなたが選んだときに、あなたが選んだアプリへ渡されます。</p>
+<h2>権限</h2>
+<ul><li><strong>SMS（受信）：</strong> 銀行からの支払いの SMS を取引にするため。SMS のキャプチャーをオンにした後のみ使用します。SMS はスマートフォン上で処理され、Finagare が SMS を送信することはありません。</li><li><strong>通知へのアクセス：</strong> 除外していないアプリの通知で同じことを行うため。アクセスを許可した後のみ使用します。</li><li><strong>位置情報：</strong> 取引の場所を記録するため。取引の編集画面で求めたとき、または新しい取引の記録をオンにしたときに、1 回だけ取得します。「メッセージからの取引の位置情報」をオンにして「常に許可」を選んだ場合、Finagare は支払いのメッセージが届いた場所を記録するために、アプリを閉じているときや使用していないときも位置情報を収集します。位置情報はスマートフォンとあなたのバックアップの中にだけ残ります。</li><li><strong>通知、アラームとリマインダー、起動時の開始：</strong> リマインダー、予定された取引、自動バックアップ、レートの更新のため。</li><li><strong>生体認証：</strong> アプリのロック解除のため。指紋や顔のデータが Finagare に渡ることはありません。</li><li><strong>ローカルネットワーク：</strong> ご自身のネットワーク上の AI サーバーやスマートウォッチに接続するため。</li><li><strong>写真（スマートウォッチ）：</strong> スマートウォッチのスクリーンショットをスマートフォンへ送るため。</li></ul>
+<p>レシートのスキャンには Google Play 開発者サービスの Google ドキュメントスキャナーを使用します。アプリ自体はカメラへのアクセスを求めません。</p>
+<h2>セキュリティ</h2>
+<p>オンラインサービスとの通信はすべて HTTPS です。暗号化なしの HTTP を使うのは、あなたが設定した場合の、ご自身のローカルネットワーク内のプライベートアドレスのサーバーとの通信だけです。アプリは PIN または生体認証でロックでき、画面をスクリーンショットから保護できます。</p>
+<h2>データの保存と削除</h2>
+<p>何を残すかはあなたが決めます。アプリ内で記録を削除し（削除したものは完全に削除するまでごみ箱に残ります）、メッセージのテキストを保存する期間を選び（変更しない限り 90 日）、AI リクエストのログを消去し、Google ドライブのバックアップをアプリのバックアップ一覧または Google ドライブから削除できます。Finagare をアンインストールするか、Android の設定でデータを消去すると、スマートフォン上に保存されたものはすべて削除されます。私たちはあなたのデータのコピーを持っていないため、私たちの側で削除するものはありません。AI サービスに送信したデータを削除するには、そのサービスの機能をご利用ください。</p>
+<h2>子ども</h2>
+<p>Finagare は大人向けのアプリであり、子どもを対象としていません。</p>
+<h2>変更</h2>
+<p>ポリシーを変更した場合は、新しい施行日とともにこのページで公開します。スマートフォンの外に出るデータに関する変更は、アプリのリリースノートに記載します。</p>
+<h2>お問い合わせ</h2>
+<p><a href="mailto:verkeev.artem.dev@gmail.com">verkeev.artem.dev@gmail.com</a></p>
+</main><footer><div class="wrap">
+<p>© 2026 Artem Verkeev · <a href="../privacy/">プライバシー</a>
+· お問い合わせ: <a href="mailto:verkeev.artem.dev@gmail.com">verkeev.artem.dev@gmail.com</a></p>
+<p class="quiet">このサイトは Cookie を使わず、他のサイトから何も読み込みません。</p>
+</div></footer>
+</body></html>

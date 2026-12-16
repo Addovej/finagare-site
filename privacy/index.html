@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finagare Privacy Policy</title>
+<meta name="description" content="Finagare Privacy Policy">
+<meta property="og:title" content="Finagare Privacy Policy">
+<meta property="og:description" content="Finagare Privacy Policy">
+<link rel="alternate" hreflang="en" href="https://finagare.artemverkeev.com/privacy/"><link rel="alternate" hreflang="ru" href="https://finagare.artemverkeev.com/ru/privacy/"><link rel="alternate" hreflang="ja" href="https://finagare.artemverkeev.com/ja/privacy/"><link rel="alternate" hreflang="x-default" href="https://finagare.artemverkeev.com/privacy/"><meta property="og:image" content="https://finagare.artemverkeev.com/assets/og.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body><header class="top"><div class="wrap">
+<a class="brand" href="../"><svg class="mark" viewBox="0 0 54 62" aria-hidden="true"><path fill="#FAF9F6" d="M14,0 H51 Q54,0 54,3 C54,10 50,14 43,14 H20 Q14,14 14,21 V55 C14,59 11,62 7,62 C3,62 0,59 0,55 V14 C0,6 6,0 14,0 Z"/><path fill="#8DE1BA" d="M24,23 H49 Q53,23 53,27 C53,33 49,36 43,36 H17 V30 Q17,23 24,23 Z"/></svg><span>Finagare</span></a>
+<nav><a href="../privacy/">Privacy</a>
+<span class="langs"><a href="../privacy/" lang="en" aria-current="true">English</a><a href="../ru/privacy/" lang="ru">Русский</a><a href="../ja/privacy/" lang="ja">日本語</a></span></nav>
+</div></header><main class="wrap doc"><h1>Finagare Privacy Policy</h1>
+<p>Effective December 17, 2026. Finagare is a personal finance app for Android phones, with a companion app for Wear OS watches, published on Google Play by Artem Verkeev (&quot;we&quot;).</p>
+<h2>In short</h2>
+<ul><li>Finagare has no account, no server of ours, no ads, no analytics, no tracking and no crash reporting.</li><li>Your financial data is stored on your phone. We never receive it, see it or sell it.</li><li>Data leaves your phone only for features you turn on or use — exchange rates, the AI features, Google Drive backups, the download of text-recognition models and your watch — and goes straight to the service named below, never to us.</li></ul>
+<h2>What Finagare stores on your phone</h2>
+<p>Accounts, transactions, categories, counterparties, budgets, goals, plans, receipts and their images, attachments, reports, settings and the app&#x27;s diagnostic journal; the SMS and notification texts the app captures when you turn capture on; the place of a transaction when you record one. This data lives in the app&#x27;s private storage, which Android protects from other apps. Android&#x27;s own backup and device transfer do not copy it. Keys you enter for AI or rate services are kept encrypted with a key of the Android Keystore.</p>
+<h2>When data leaves your phone</h2>
+<p><strong>Exchange rates.</strong> To keep rates current, Finagare asks the rate provider you choose for the rates of your currencies — automatically on a schedule you can change or turn off, and when you tap Update now. The request names the currencies, not you. Providers offered: the European Central Bank, Frankfurter, the National Bank of Georgia, ExchangeRate-API and currency-api (through the jsDelivr and Cloudflare Pages networks), or a custom provider you set up. Like any website, a provider sees your device&#x27;s IP address.</p>
+<p><strong>AI features, only with an AI connection you set up.</strong> Finagare includes no AI service and sends nothing to one until you add a connection with your own key — OpenAI, Anthropic, Google Gemini, OpenRouter, another compatible service, or a server such as Ollama or LM Studio on your device or local network. Then:</p>
+<ul><li><em>Receipt recognition by AI</em> (off by default; recognition on the phone is the default) sends the photos of each receipt you scan, choose or share, with the names of your categories.</li><li><em>AI report</em> sends, after showing you exactly what will be sent, totals for the period you chose — income, expenses, balances, debts, budgets and goals by currency — and category names; never your transactions, notes or the names of your accounts and counterparties.</li><li><em>Create template with AI</em> sends, when you tap Create in its dialog, the one message you opened (an SMS or a notification), its sender and time, and the names of your accounts, categories and counterparties, so that the service can write a template that reads such messages.</li></ul>
+<p>What the service does with this data is governed by its own terms and privacy policy and by your agreement with it. The app keeps a log of these requests on your phone, which you can turn off and clear.</p>
+<p><strong>Google Drive backups.</strong> When you choose Google Drive for a backup, Finagare uploads the backup file to a <code>Finagare_backups</code> folder in your own Google Drive, using the Google account you pick, and can see only the files it created there. A backup is encrypted with your password (AES-256-GCM) unless you choose no encryption after a warning; the keys of your AI and rate services and the texts of your messages go only into encrypted backups. Google stores the file under Google&#x27;s privacy policy.</p>
+<p><strong>Text-recognition models.</strong> If you download the models for recognizing receipts on your phone, Finagare fetches fixed model files from ModelScope. Nothing about you or your receipts is sent.</p>
+<p><strong>Your watch.</strong> If you install the watch app and turn on capture there, the watch sends the texts of payment notifications, and screenshots if you turn that on, to your phone through Google Play services. The watch app reads only the system&#x27;s screenshot folder and keeps no copy after delivery. Setting up the watch&#x27;s access connects the phone to your watch over your local network.</p>
+<p><strong>Things you share.</strong> Exports, shared backups, the diagnostic journal and locations you open on a map go to the app you choose, only when you choose.</p>
+<h2>Permissions</h2>
+<ul><li><strong>SMS (receive):</strong> to turn payment SMS from your banks into transactions, only after you turn on SMS capture. SMS are processed on your phone; Finagare never sends SMS.</li><li><strong>Notification access:</strong> to do the same with notifications of the apps you do not exclude, only after you grant it.</li><li><strong>Location:</strong> to record where a transaction happened, once, when you ask in the transaction editor or turn on recording for new transactions. With &quot;Location for transactions from messages&quot; turned on and &quot;Allow all the time&quot; granted, Finagare collects location data to record where a payment message arrived, even when the app is closed or not in use. Locations stay on your phone and in your backups.</li><li><strong>Notifications, alarms and reminders, start at boot:</strong> for reminders, scheduled operations, automatic backups and rate updates.</li><li><strong>Biometrics:</strong> to unlock the app; the fingerprint or face data never reaches Finagare.</li><li><strong>Local network:</strong> to reach an AI server or your watch on your own network.</li><li><strong>Photos (on the watch):</strong> to send your watch screenshots to your phone.</li></ul>
+<p>Scanning a receipt uses Google&#x27;s document scanner in Google Play services; the app does not ask for the camera itself.</p>
+<h2>Security</h2>
+<p>Traffic to every online service uses HTTPS; plain HTTP is used only for a server at a private address on your own local network, if you set one up. You can lock the app with a PIN or biometrics and hide its screens from screenshots.</p>
+<h2>Keeping and deleting your data</h2>
+<p>You decide what stays. Delete records in the app (deleted items wait in the recycle bin until you delete them for good), choose how long message texts are kept (90 days unless you change it), clear the AI request log, and delete Drive backups from the app&#x27;s backup list or from Google Drive. Uninstalling Finagare, or clearing its data in Android settings, removes everything it keeps on your phone. We hold no copy of your data, so there is nothing for us to delete. To delete data you sent to an AI service, use that service&#x27;s own controls.</p>
+<h2>Children</h2>
+<p>Finagare is meant for adults and is not directed to children.</p>
+<h2>Changes</h2>
+<p>We publish a changed policy on this page with a new effective date; a change in what leaves your phone is named in the app&#x27;s release notes.</p>
+<h2>Contact</h2>
+<p><a href="mailto:verkeev.artem.dev@gmail.com">verkeev.artem.dev@gmail.com</a></p>
+</main><footer><div class="wrap">
+<p>© 2026 Artem Verkeev · <a href="../privacy/">Privacy</a>
+· Contact: <a href="mailto:verkeev.artem.dev@gmail.com">verkeev.artem.dev@gmail.com</a></p>
+<p class="quiet">This site sets no cookies and loads nothing from other sites.</p>
+</div></footer>
+</body></html>
