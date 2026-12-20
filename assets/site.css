@@ -77,6 +77,8 @@ a { color: inherit; }
 .btn:hover { border-color: currentColor; }
 .btn.primary { background: var(--mint); color: #062a2f; border-color: var(--mint); }
 .btn.primary:hover { filter: brightness(1.05); }
+.btn .ext { flex: none; opacity: 0.75; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .doc .btn { border-color: var(--line); }
 .doc .btn.primary { border-color: var(--mint); }
 
@@ -108,10 +110,43 @@ a { color: inherit; }
 h2 { font-size: 30px; letter-spacing: -0.02em; margin: 64px 0 20px; }
 :lang(ja) h2 { letter-spacing: 0; }
 
-.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.shot { margin: 0; }
-.shot img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); }
+/* Screenshots: a row that scrolls sideways and snaps to each one, without a script. Where the browser draws
+   carousel markers and buttons (::scroll-marker, ::scroll-button), dots show the position and arrows turn the
+   row; elsewhere a thin scrollbar and the «3 / 8» under each screenshot do. */
+.shots {
+  display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  overscroll-behavior-x: contain; padding: 4px 2px 14px; scrollbar-width: thin; border-radius: 22px;
+  anchor-name: --shots;
+}
+.shots:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+.shot { margin: 0; flex: 0 0 clamp(200px, 23%, 250px); scroll-snap-align: start; }
+.shot img, .shot .phone { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); }
 .shot figcaption { text-align: center; color: var(--muted); font-size: 15px; margin-top: 10px; }
+.shot .count { display: block; font-size: 13px; opacity: 0.8; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+@supports selector(::scroll-marker) {
+  .shots { scrollbar-width: none; scroll-marker-group: after; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shot .count { display: none; }
+  .shots::scroll-marker-group { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+  .shot::scroll-marker {
+    content: ""; width: 10px; height: 10px; border-radius: 5px; background: color-mix(in srgb, var(--muted) 45%, transparent);
+  }
+  .shot::scroll-marker:target-current { width: 28px; background: var(--mint); }
+  .shot::scroll-marker:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+  .shots::scroll-button(*) {
+    position: absolute; position-anchor: --shots; width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink, currentColor); font-size: 26px;
+    line-height: 1; cursor: pointer; box-shadow: 0 6px 16px rgba(0, 20, 24, 0.18); z-index: 1;
+  }
+  .shots::scroll-button(*):disabled { opacity: 0; pointer-events: none; }
+  .shots::scroll-button(left) { content: "‹" / "Previous"; top: anchor(center); left: anchor(left); translate: -40% -50%; }
+  .shots::scroll-button(right) { content: "›" / "Next"; top: anchor(center); right: anchor(right); translate: 40% -50%; }
+  :lang(ru) .shots::scroll-button(left) { content: "‹" / "Назад"; }
+  :lang(ru) .shots::scroll-button(right) { content: "›" / "Дальше"; }
+  :lang(ja) .shots::scroll-button(left) { content: "‹" / "前へ"; }
+  :lang(ja) .shots::scroll-button(right) { content: "›" / "次へ"; }
+}
 
 /* Privacy band */
 .band { background: var(--brand); color: #f3f6f4; margin-top: 72px; padding: 8px 0 48px; }
@@ -149,7 +184,7 @@ footer p { margin: 6px 0; }
   .hero { padding: 36px 0 64px; }
   .hero-grid { grid-template-columns: 1fr; }
   .hero-phone { display: none; }
-  .shots { grid-template-columns: repeat(2, 1fr); }
+  .shot { flex-basis: 62%; scroll-snap-align: center; }
   .langs { padding-left: 0; border-left: 0; }
   .doc h1 { font-size: 32px; }
 }
